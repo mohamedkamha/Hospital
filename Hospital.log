@@ -1,0 +1,3 @@
+﻿  Hospital.cpp
+C:\Users\mohamed ahmed\Desktop\git hub\Hospital\Hospital.cpp(86,25): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  Hospital.vcxproj -> C:\Users\mohamed ahmed\Desktop\git hub\Hospital\x64\Debug\Hospital.exe

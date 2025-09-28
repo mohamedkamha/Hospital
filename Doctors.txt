@@ -1,0 +1,5 @@
+d1|salem|blood|011111111
+d2|lotfy|nutration|0122222222
+d3|alaa|brin|01555555
+d4|x|eyes|01000000
+d5|mousa|noise|01777777
